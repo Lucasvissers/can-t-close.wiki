@@ -1,0 +1,1 @@
+Download the .vbs file from the code and put in on your friends desktop.
